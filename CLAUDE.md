@@ -192,7 +192,12 @@ and schema. That is further along than BizRevGrowth was at the same point.
 ## KEY FILES
 - **`build/terms_and_conditions_block.html`** — the finished `/terms-and-conditions`
   page as ONE custom-HTML block. 13 sections, §10 is the A2P messaging spine.
-  Pure ASCII, Lora/Inter. **Built 2026-08-02, not yet pasted or published.**
+- **`build/privacy_policy_block.html`** — the finished `/privacy-policy` page,
+  same treatment. 12 sections, §4 is the A2P spine and carries the verbatim
+  carrier sentence. **Children's privacy is 18, not 13** — 18 matches the ToS
+  age requirement; the sibling DBA's 13 was deliberately NOT imported.
+  Both blocks: pure ASCII, Lora/Inter, `#055346`. They cross-link to each other.
+  **Built 2026-08-02, neither pasted nor published yet.**
 - **`docs/GHL_Site_Launch_Playbook.md` — the process. Read it before touching
   the site.** Carries the full GHL landmine list.
 - `docs/Baseline_Audit_2026-08-01.md` — what was true before we started

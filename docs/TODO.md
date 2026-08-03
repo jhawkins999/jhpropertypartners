@@ -16,9 +16,12 @@ Live next-session checklist. Checkboxes, not prose. Context lives in
       brokerage, no-guaranteed-offer, liability and governing-law clauses survive.
 - [x] **Frequency reconciled to "varies"** (John), killing the old numeric
       commitment.
-- [x] **Address added** to the contact block; the live page had none.
-- [ ] **Paste the block into GHL and PUBLISH.** Separate buttons. John's step or
-      a driven-browser step; verify on production in raw HTML afterwards.
+- [x] **Address added** to both contact blocks; the live pages had none.
+- [x] **Privacy policy merged too** — `build/privacy_policy_block.html`, §4 is
+      the A2P spine. Adds a data-retention section the live page lacked, and
+      cross-links to the messaging terms.
+- [ ] **Paste BOTH blocks into GHL and PUBLISH.** Separate buttons. John's step
+      or a driven-browser step; verify on production in raw HTML afterwards.
 - [ ] **⛔ BLOCKER: strip `Fast Property Solution` from the site.** See CLAUDE.md.
       The `/testimonials` second `<title>` + `Organization` schema is the urgent
       one. **Needs John's decision on the 4.9/50 review claim.**

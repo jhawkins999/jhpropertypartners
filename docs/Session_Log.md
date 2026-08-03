@@ -30,7 +30,13 @@ session will miss it.
   wrong and is now rule 3a. The contamination is the proof. Good news: the
   `/contact` form's opt-in structure is already right (two checkboxes, separate
   marketing consent, neither required nor pre-checked) and the privacy policy
-  already carries the mandated mobile-opt-in sentence.
+  already carries the mandated mobile-opt-in sentence. **The privacy policy got
+  the same merge treatment** (`build/privacy_policy_block.html`, 12 sections,
+  §4 the A2P spine): it gains a data-retention section the live page lacked and
+  a cross-link to the messaging terms, and **keeps children's privacy at 18
+  rather than importing the sibling DBA's 13**, which would have contradicted
+  the ToS age requirement. Both blocks are built and validated, **neither is
+  published.**
 
 - **2026-08-01 (1st) — Repo seeded and baseline captured.** Created the project
   and ran the Phase 0 audit from `docs/GHL_Site_Launch_Playbook.md` before
