@@ -132,6 +132,20 @@ writing a word of copy against it.**
 Not stated anywhere yet. Do not invent numbers, timelines ("close in 7 days"),
 fee structures, or guarantees.
 
+## ⛔ MISSOURI SB 973 — EFFECTIVE 2026-08-28
+Full research: `docs/Wholesaling_Law_KS_MO_2026-08-02.md`. Signed by the
+Governor. From **2026-08-28**, a wholesaler must give the owner a **separate
+written disclosure 14 CALENDAR DAYS BEFORE contracting** on **1-4 unit
+residential**. Enforced under the Merchandising Practices Act: private suits,
+**AG enforcement**, and an automatic **seller cancellation right**.
+
+- **Duplexes and quadplexes are IN SCOPE. 5+ unit multifamily is NOT.**
+- **Kansas has no equivalent rule.** The state line splits the KC metro.
+- ⛔ **UNRESOLVED: whether a licensed licensee is exempt.** Jules is licensed in
+  MO. No source answered this. **Ask the attorney; do not assume.**
+- **A 14-day waiting period contradicts "sell your house fast"** on the MO side.
+  That is a positioning problem, not only a legal one.
+
 ## LEGAL IDENTITY — CONFIRMED (John, 2026-08-02)
 All of this is stated by John and is safe to use in legal copy and A2P filings.
 
@@ -140,7 +154,9 @@ All of this is stated by John and is safe to use in legal copy and A2P filings.
   LLC** — GHL's Ask AI got exactly this wrong on the other project.
 - **Address: 7901 4th St N Ste 11981, St. Petersburg, FL 33702**
 - **Phone: (816) 477-4111** · **Email: info@jhpropertypartners.com**
-- **Governing law: Florida**
+- **Governing law: Florida** (Triwise is a Florida corporation; the operation is
+  based in **Kansas City**, and both partners intend to relocate to Florida.)
+- **Jules Holihen is licensed in KANSAS and MISSOURI.**
 - **SMS message frequency is "varies."** John killed the old "up to 10 per
   month / up to 4 promotional" commitment on 2026-08-02. **Do not reintroduce a
   numeric frequency** — it is a commitment that can be breached.
