@@ -76,9 +76,28 @@ It is not approved positioning (rule 3a); treat it as a symptom to ask about.
   homepage's internal path and currently serves duplicate content.
 - Owner: John Hawkins (same person as the BizRevGrowth and Triwise projects).
 
-**UNKNOWN and needed:** the offer in John's own words, the buy criteria/market,
-the geography, how leads are worked after the form, what happens to a house
-after purchase, and whether this is his own operation or a partnership.
+## WHO — CONFIRMED (John, 2026-08-02)
+- **It is a two-person partnership.** **John Hawkins** is the business side.
+  **Jules Holihen** is **a licensed real estate agent**.
+- **"JH" is deliberately both their initials** — John Hawkins and Jules
+  Holihen. It reads as either. Do not "fix" it to one person.
+- **The model is wholesaling** — **houses AND land.** ToS section 2 already
+  discloses it: "purchasing properties directly and/or assigning purchase
+  contracts to third-party buyers."
+- **The site came from `aidreamteam.io`**, a vendor selling AI voice agents for
+  wholesaling. **This explains every contamination in this file**: the
+  `Fast Property Solution` strings, the foreign GHL bucket
+  `60HdM478UtbrWHBfXZln` (almost certainly the vendor's or another customer's),
+  the placeholder schema, and the `FPS new 1 Google.mp4` asset.
+- ⚠️ **INFERRED, not confirmed:** that other aidreamteam customers run
+  near-identical sites, which would make the template copy duplicate content
+  across a whole vendor cohort. Worth checking before investing in that copy.
+
+**STILL UNKNOWN and needed:** the geography / `areaServed` (**houses and land
+may have different footprints** — land buyers often operate well beyond a
+metro); whether **outbound** calling or texting is in play and to whom; whether
+Jules is an owner of Triwise Solutions, Inc. or a partner outside the entity;
+and what happens to a property after contract.
 
 ## ⛔ SEPARATE FROM BIZREVGROWTH AND TRIWISE
 Different business, different audience, different offer.

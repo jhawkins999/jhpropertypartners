@@ -51,7 +51,19 @@ them.**
 - [ ] **What is the offer, in your words?** Cash offer on what kind of property,
       in what condition, in what geography?
 - [ ] **Who is the seller you want?** Probate, inherited, tired landlord,
-      pre-foreclosure, relocation, something else?
+      pre-foreclosure, relocation, something else? **And land sellers - the
+      model covers land too, which is usually a different audience entirely.**
+- [ ] **⛔ Does the A2P campaign cover OUTBOUND?** The terms built 2026-08-02
+      cover inbound, form-based consent only. If AI voice agents or texts go to
+      homeowners who never opted in, that is a different regime and a different
+      campaign use case. **Registering the wrong use case gets numbers blocked.**
+- [ ] **Jules is a licensed agent - is licensee-as-principal disclosure on the
+      site?** Most states require a licensee buying for their own account to
+      disclose it affirmatively. ToS section 2 disclaims agency, which is
+      correct for the company, but is NOT the same as that disclosure.
+- [ ] **Confirm wholesaling licensure rules for the actual operating states.**
+      Several states now restrict or license wholesaling and the law has moved
+      fast. If the market is the KC metro, that is **two states, MO and KS.**
 - [ ] **What can we actually claim?** Close times, fees, "as-is", who pays what.
       Anything we put on the site has to be substantiable.
 - [ ] **Are the testimonials real and attributable?** ⛔ Now urgent: the page's
