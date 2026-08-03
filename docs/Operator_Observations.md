@@ -145,8 +145,77 @@ rendering or computed style genuinely matters.
 
 ---
 
+## Section 2 — A2P and the limits of production (this project, 2026-08-02)
+
+### 2a · Production is evidence, not authority
+
+**John, verbatim: "live is no good and is never full source of truth."** This
+corrects the seed instruction in `CLAUDE.md`, which had said a section could be
+filled from "what is verifiable on the live site." It cannot. Production tells
+you what is DEPLOYED. It never tells you what is CORRECT.
+
+The proof arrived the same session. The live site carried **another company's
+name, `Fast Property Solution`**, in four places:
+
+- `/`, `/services`, `/contact`, `/testimonials` — inside the consent field's
+  `preview` value in the form payload. **Does not render**, but ships in source.
+- `/testimonials` — a `c-custom-code` block injecting a **second `<title>`**
+  ("Customer Reviews | Fast Property Solution | 5-Star Rated") **and a live
+  `Organization` JSON-LD** named `Fast Property Solution` with
+  `aggregateRating` 4.9 / 50 reviews. This one renders and is indexable.
+
+Had the seed rule been followed literally, "Fast Property Solution" would have
+been written into canon as a verified fact.
+
+### 2b · A payload-only string is a different severity from a rendered one
+
+Both are worth fixing; only one is urgent. **Separate the two before reporting**,
+or a real problem gets buried next to a cosmetic one. The test is whether the
+string survives tag-stripping into visible text or into `<head>`, not whether
+`grep` found it.
+
+### 2c · A second `<title>` can hide in a body-level custom-code block
+
+`/testimonials` served two `<title>` tags: the real one from the SEO panel and
+another injected by a custom HTML element in the page body. **A page's SEO panel
+looking correct does not mean the page has one title.** Parse all matches for
+`<title>`, never just the first.
+
+### 2d · For A2P, the form matters more than the terms page
+
+Carrier/TCR vetting looks at the actual opt-in. What JHPP got RIGHT, and what to
+copy on the next site: **two separate checkboxes** (general contact, and a
+distinct marketing consent), **both `required="false"`, neither pre-checked.**
+Consent that is a condition of submission fails vetting.
+
+⚠️ Still open here: the first checkbox is labelled *"By submitting your
+information, you agree to receive..."* — submission-bundled phrasing sitting on
+a checkbox. The second gets it right: *"By checking this box, I consent..."*
+**Label a checkbox for the act of checking it.**
+
+### 2e · Merge legal pages, do not swap them
+
+The instinct on "make this page match the one that passed" was to replace the
+page. That would have deleted the brokerage/agency disclaimer, the no-guaranteed-
+offer clause, limitation of liability and governing law from a live house-buying
+site. **The A2P language is a SECTION, not a page.** John confirmed: "good to
+merge and not replace." Superset, never swap.
+
+### 2f · Reconcile every page that states the same fact
+
+The old `/terms-and-conditions` committed to "up to 10 messages per month" and
+"up to 4 promotional." A frequency number is a promise that can be breached, and
+two live pages stating different frequencies is a vetting risk on its own. Ruled
+2026-08-02: **frequency is "varies."**
+
+---
+
 ## Changelog
 
 - **2026-08-01** — File created. Section 1 ported from the BizRevGrowth repo:
   GoHighLevel platform behaviour and verification method only, with an explicit
   note that no brand or content canon came with it.
+- **2026-08-02** — Section 2 added, the first earned on THIS project. Covers
+  John's ruling that production is never a source of truth, the
+  `Fast Property Solution` contamination that proved it, A2P opt-in form
+  structure, and merge-don't-swap for legal pages.

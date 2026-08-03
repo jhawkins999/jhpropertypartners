@@ -3,10 +3,30 @@ Live next-session checklist. Checkboxes, not prose. Context lives in
 `CLAUDE.md`; history in `docs/Session_Log.md`; process in
 `docs/GHL_Site_Launch_Playbook.md`.
 
-> ⚠️ **BizRevGrowth comes first** (John, 2026-08-01). This repo is seeded and
-> ready, but the BRG site pass finishes before real work starts here.
+> ✅ **JHPP is the active project** (John, 2026-08-02, deliberately switching
+> off BizRevGrowth). **A2P registration is the goal driving this pass.**
 
 ---
+
+## 🔥 A2P — THE ACTIVE TRACK
+
+- [x] **SMS terms written**, matching the sibling DBA's page that already passed
+      vetting. `build/terms_and_conditions_block.html`, §10.
+- [x] **Merged, not swapped** (John: "good to merge and not replace"), so the
+      brokerage, no-guaranteed-offer, liability and governing-law clauses survive.
+- [x] **Frequency reconciled to "varies"** (John), killing the old numeric
+      commitment.
+- [x] **Address added** to the contact block; the live page had none.
+- [ ] **Paste the block into GHL and PUBLISH.** Separate buttons. John's step or
+      a driven-browser step; verify on production in raw HTML afterwards.
+- [ ] **⛔ BLOCKER: strip `Fast Property Solution` from the site.** See CLAUDE.md.
+      The `/testimonials` second `<title>` + `Organization` schema is the urgent
+      one. **Needs John's decision on the 4.9/50 review claim.**
+- [ ] **Reword the first consent checkbox** on `/contact` from "By submitting
+      your information, you agree..." to "By checking this box, I consent..."
+      to match the second one.
+- [ ] Confirm privacy policy is reachable from the form (it carries the required
+      mobile-opt-in sentence already — verified 2026-08-02).
 
 ## 🟡 PHASE 0 — QUESTIONS FOR JOHN (blocks almost everything else)
 
@@ -19,15 +39,16 @@ them.**
       pre-foreclosure, relocation, something else?
 - [ ] **What can we actually claim?** Close times, fees, "as-is", who pays what.
       Anything we put on the site has to be substantiable.
-- [ ] **Are the testimonials real and attributable?** There is a `/testimonials`
-      page AND two `Review` nodes in the homepage schema. See the warning in
-      the baseline audit: self-serving review markup is a manual-action risk if
-      it is not genuine, and the FTC's 2024 review rule applies here.
-- [ ] **Is there a brand kit?** Colours, fonts, logo files.
+- [ ] **Are the testimonials real and attributable?** ⛔ Now urgent: the page's
+      schema credits **4.9 / 50 reviews to `Fast Property Solution`**, a
+      different company. Self-serving review markup is a manual-action risk and
+      the FTC's 2024 review rule applies here.
+- [ ] **Brand colours?** Fonts are settled (Lora / Inter). Colours are not.
 - [ ] **Any banned language?** Carry over "no em dashes" and outcome-focused
       copy from the other projects, or start fresh?
-- [ ] **What legal entity is behind this**, for schema, terms, and any A2P work?
-- [ ] **Is SMS in play?** If yes, A2P registration becomes a critical path item.
+- [x] **What legal entity is behind this** — `Triwise Solutions, Inc.
+      (DBA JH Property Partners)`, St. Petersburg FL, Florida law. (2026-08-02)
+- [x] **Is SMS in play?** Yes. A2P is the active track.
 
 ## 🔴 QUICK WINS — verified broken, safe to fix without any of the above
 

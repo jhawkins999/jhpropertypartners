@@ -17,8 +17,15 @@ actually caused harm on a GoHighLevel site.*
 3. **"UNKNOWN" IN THIS FILE MEANS UNKNOWN.** Most of this document is
    deliberately blank. **Do not fill a section from inference, from the other
    projects, or from what "usually" works for cash-buyer sites.** Fill it only
-   from what John actually says or what is verifiable on the live site. A
-   confident guess written into canon is worse than a blank.
+   from what John actually says. A confident guess written into canon is worse
+   than a blank.
+3a. **⛔ THE LIVE SITE IS NOT A SOURCE OF TRUTH.** (John, 2026-08-02: *"live is
+   no good and is never full source of truth."*) Production tells you what IS
+   DEPLOYED. It never tells you what is CORRECT, and it is never authority for
+   canon. Verified on 2026-08-02: the live site carried **another company's
+   name** (`Fast Property Solution`) in four pages' form payloads and in a live
+   `Organization` schema on `/testimonials`. Anything read off production is
+   **evidence to bring to John**, not a fact to write down.
 4. **NEITHER BIZREVGROWTH NOR TRIWISE CANON GOVERNS THIS PROJECT.** Different
    business, audience and offer. Process discipline ports; content canon never
    does. See the SEPARATE section below for the explicit do-not-import list.
@@ -54,12 +61,13 @@ actually caused harm on a GoHighLevel site.*
 > **⚠️ THIS FILE IS A SKELETON, SEEDED 2026-08-01.** Most of it is marked
 > **UNKNOWN**. That is deliberate. Nothing here was inferred, assumed, or
 > carried over from another project. Fill each section in only from what John
-> actually says or what is verifiable on the live site. **Do not guess, and do
-> not let a blank section become an invented one.**
+> actually says. **Production is not a substitute** (see rule 3a). **Do not
+> guess, and do not let a blank section become an invented one.**
 
 ## WHAT THIS IS
-JH Property Partners buys houses for cash. The live site's own words:
-**"Sell Your House Fast for Cash."**
+JH Property Partners buys houses for cash. The live site says
+*"Sell Your House Fast for Cash"* — **that is production talking, not John.**
+It is not approved positioning (rule 3a); treat it as a symptom to ask about.
 
 - Domain: **jhpropertypartners.com** — LIVE, and it is a **GoHighLevel site**
   (LeadConnector / filesafe / msgsndr all present in the HTML). Not custom code.
@@ -80,14 +88,20 @@ import: BRG's pricing tiers, its "never the actor" rule, its banned-word list,
 its no-testimonials rule, its brand palette, the $50K guarantee, or anything
 from `~/projects/triwise-fm`. Do not run `/canon` here.
 
-What DOES carry over is **process, not content**:
-`docs/GHL_Site_Launch_Playbook.md` and the four scripts in `scripts/`.
+Three things, and only these three, genuinely cross over:
+1. **Process** — `docs/GHL_Site_Launch_Playbook.md` and the scripts in `scripts/`.
+2. **The legal entity.** JHPP and BizRevGrowth are **sibling DBAs of the same
+   Triwise Solutions, Inc.** (John, 2026-08-02.) The Inc., its address and its
+   Florida governing law are genuinely shared facts, not imported canon.
+3. **Compliance artifacts that already cleared a carrier**, e.g. the A2P
+   messaging-terms wording. Reused deliberately, with every brand string swapped.
 
 ⚠️ Note one concrete difference already visible: this site HAS a
 `/testimonials` page. BizRevGrowth banned testimonials because it had zero
-clients. **That rule does not apply here** — but before relying on any of them,
-confirm with John that they are real and that he can substantiate them. The
-FTC's 2024 rule on consumer reviews applies to this industry too.
+clients. **That rule does not apply here** — but see the BASELINE section: as of
+2026-08-02 that page's schema credits its reviews to **a different company**.
+Nothing on it is safe to rely on until John confirms the reviews are real and
+substantiable. The FTC's 2024 rule on consumer reviews applies to this industry.
 
 ## AUDIENCE — UNKNOWN
 The seller is presumably a homeowner who wants speed or certainty over price
@@ -99,10 +113,26 @@ writing a word of copy against it.**
 Not stated anywhere yet. Do not invent numbers, timelines ("close in 7 days"),
 fee structures, or guarantees.
 
-## BRAND — UNKNOWN
-No brand kit supplied. Colours, fonts, and logo files have not been audited.
-Run the Phase 1 sweep in the playbook and record what is actually on the site
-before proposing changes.
+## LEGAL IDENTITY — CONFIRMED (John, 2026-08-02)
+All of this is stated by John and is safe to use in legal copy and A2P filings.
+
+- **Legal entity: `Triwise Solutions, Inc. (DBA JH Property Partners)`.** Same
+  Inc. as BizRevGrowth, which is a sibling DBA. **The entity is an Inc., not an
+  LLC** — GHL's Ask AI got exactly this wrong on the other project.
+- **Address: 7901 4th St N Ste 11981, St. Petersburg, FL 33702**
+- **Phone: (816) 477-4111** · **Email: info@jhpropertypartners.com**
+- **Governing law: Florida**
+- **SMS message frequency is "varies."** John killed the old "up to 10 per
+  month / up to 4 promotional" commitment on 2026-08-02. **Do not reintroduce a
+  numeric frequency** — it is a commitment that can be breached.
+
+## BRAND — FONTS CONFIRMED, REST UNKNOWN
+- **Fonts: Lora for headlines, Inter for body.** (John, 2026-08-02.)
+- Colours: **still UNKNOWN.** `#055346` (deep green) and `#f3c395` (tan) are the
+  most-used non-neutral hexes measured on production, and `#055346` is what the
+  legal blocks in `build/` use. **Measured, NOT ruled on** — see rule 3a. Get
+  John to confirm before treating either as canon.
+- Logo files: not audited.
 
 ## VOICE / BANNED LANGUAGE — UNKNOWN
 No list agreed yet. Two rules John has applied to his other projects that are
@@ -128,6 +158,22 @@ content block that did not exist**. Fine as a layout nudge; never near copy,
 legal text, or a factual claim. Verify anything it says against the layer tree
 and raw production HTML.
 
+## ⛔ ANOTHER COMPANY'S NAME IS ON THIS SITE (found 2026-08-02, NOT yet fixed)
+`Fast Property Solution` is live on four pages. Two severities:
+
+- **Renders / indexable — `/testimonials`:** a body-level custom-code block
+  injects a **second `<title>`** ("Customer Reviews | Fast Property Solution |
+  5-Star Rated") **and a live `Organization` JSON-LD** named
+  `Fast Property Solution` carrying `aggregateRating` **4.9 / 50 reviews**.
+- **Payload only — `/`, `/services`, `/contact`, `/testimonials`:** the consent
+  field's `preview` value names the same company. Ships in source; does not render.
+
+**Why this is on the critical path for A2P:** carrier/TCR vetting checks that the
+site matches the brand being registered. A page whose title and structured data
+name a different company is a brand-mismatch signal, and rejections do not
+explain themselves. **Flagged to John, deliberately not acted on** — deleting
+live schema and a review claim is his decision, not a cleanup.
+
 ## BASELINE (measured 2026-08-01, before any changes)
 Full detail: `docs/Baseline_Audit_2026-08-01.md`. Headlines:
 
@@ -144,6 +190,9 @@ and schema. That is further along than BizRevGrowth was at the same point.
 - No `robots` meta anywhere; no custom 404 verified yet.
 
 ## KEY FILES
+- **`build/terms_and_conditions_block.html`** — the finished `/terms-and-conditions`
+  page as ONE custom-HTML block. 13 sections, §10 is the A2P messaging spine.
+  Pure ASCII, Lora/Inter. **Built 2026-08-02, not yet pasted or published.**
 - **`docs/GHL_Site_Launch_Playbook.md` — the process. Read it before touching
   the site.** Carries the full GHL landmine list.
 - `docs/Baseline_Audit_2026-08-01.md` — what was true before we started

@@ -6,6 +6,32 @@ session will miss it.
 
 ## Sessions (newest first)
 
+- **2026-08-02 (2nd) — A2P track opened; terms page built; foreign brand found
+  on the live site.** John switched off BizRevGrowth deliberately to get A2P
+  done here. **Confirmed and now canon:** legal entity is `Triwise Solutions,
+  Inc. (DBA JH Property Partners)` — a **sibling DBA of BizRevGrowth**, same
+  Inc. — at 7901 4th St N Ste 11981, St. Petersburg FL 33702, Florida law,
+  (816) 477-4111, info@jhpropertypartners.com; **fonts are Lora headlines /
+  Inter body**; **SMS frequency is "varies"**, killing the old "up to 10 per
+  month / up to 4 promotional" numeric commitment. **Built
+  `build/terms_and_conditions_block.html`**: one custom-HTML block, pure ASCII,
+  13 sections with §10 replaced by the messaging-terms wording that already
+  passed vetting on the sibling DBA. **John ruled merge, not swap**, so the
+  brokerage/agency disclaimer, no-guaranteed-offer clause, limitation of
+  liability and governing law all survive; a physical address was added because
+  the live contact block had none. **Not yet pasted or published.**
+  ⛔ **Biggest find: `Fast Property Solution`, a different company, is live on
+  four pages** — payload-only on `/`, `/services`, `/contact`, but on
+  `/testimonials` it is a **second `<title>` plus a live `Organization` schema
+  claiming 4.9 / 50 reviews.** Flagged, deliberately not touched: deleting a
+  live review claim is John's call. **Canon correction from John: "live is no
+  good and is never full source of truth"** — `CLAUDE.md` had said sections
+  could be filled from what is verifiable on production; that instruction was
+  wrong and is now rule 3a. The contamination is the proof. Good news: the
+  `/contact` form's opt-in structure is already right (two checkboxes, separate
+  marketing consent, neither required nor pre-checked) and the privacy policy
+  already carries the mandated mobile-opt-in sentence.
+
 - **2026-08-01 (1st) — Repo seeded and baseline captured.** Created the project
   and ran the Phase 0 audit from `docs/GHL_Site_Launch_Playbook.md` before
   writing anything. **The site is live and is a GoHighLevel build** (same
