@@ -174,6 +174,25 @@ name a different company is a brand-mismatch signal, and rejections do not
 explain themselves. **Flagged to John, deliberately not acted on** — deleting
 live schema and a review claim is his decision, not a cleanup.
 
+### The site is a clone of that business, and still carries its plumbing
+- **JHPP's own GHL location is `sWoi8kvmPSy8PQZMcWJM`.** All real site media
+  lives there.
+- **The homepage `Organization` logo points at `60HdM478UtbrWHBfXZln`** — a
+  DIFFERENT GHL sub-account. One file, `f2dcd81a...png` (476x316). It is
+  rendered on the homepage with `alt=""` and `opacity:0`, i.e. invisible, while
+  being declared as the brand's logo in structured data. **That asset is not
+  ours and can vanish without notice.**
+- A video in JHPP's own bucket is named **`FPS new 1 Google.mp4`**. FPS.
+- **Every image JHPP actually owns is an icon**: 90x90, 80x61, 166x31. **There
+  is no logo asset large enough for schema or `og:image`.** John must upload
+  one (uploads are always his step, Operator_Observations 1f).
+
+### The homepage schema was unfinished template boilerplate
+Literal `"Business Name"`, `"YOUR COMPANY NAME"` and `"YOUR LOCATION"` were live
+in structured data. Rewritten in `build/homepage_schema.json`. **`RealEstateAgent`
+was dropped on purpose: it contradicts ToS section 2**, which disclaims acting as
+an agent, broker or fiduciary. Do not put it back.
+
 ## BASELINE (measured 2026-08-01, before any changes)
 Full detail: `docs/Baseline_Audit_2026-08-01.md`. Headlines:
 

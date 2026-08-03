@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jhpropertypartners.com/#org",
+      "name": "JH Property Partners",
+      "legalName": "Triwise Solutions, Inc.",
+      "alternateName": "Triwise Solutions, Inc. (DBA JH Property Partners)",
+      "url": "https://jhpropertypartners.com",
+      "description": "JH Property Partners is a real estate solutions company. We work directly with property owners to evaluate properties and make cash purchase offers.",
+      "telephone": "+1-816-477-4111",
+      "email": "info@jhpropertypartners.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "7901 4th St N Ste 11981",
+        "addressLocality": "St. Petersburg",
+        "addressRegion": "FL",
+        "postalCode": "33702",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://jhpropertypartners.com/#service-cash-offer",
+      "name": "Sell Your House Fast",
+      "serviceType": "Cash home purchase",
+      "description": "We evaluate properties submitted through the site or by phone, prepare and present purchase offers, purchase properties directly and/or assign purchase contracts, and coordinate closings with title companies and escrow agents.",
+      "provider": {
+        "@id": "https://jhpropertypartners.com/#org"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jhpropertypartners.com/#website",
+      "url": "https://jhpropertypartners.com",
+      "name": "JH Property Partners",
+      "publisher": {
+        "@id": "https://jhpropertypartners.com/#org"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jhpropertypartners.com/#webpage",
+      "url": "https://jhpropertypartners.com",
+      "name": "A Simple Way to Sell Your House",
+      "headline": "A Simple Way to Sell Your House",
+      "description": "JH Property Partners works directly with property owners to evaluate properties and make cash purchase offers.",
+      "isPartOf": {
+        "@id": "https://jhpropertypartners.com/#website"
+      },
+      "about": {
+        "@id": "https://jhpropertypartners.com/#org"
+      },
+      "mainEntity": {
+        "@id": "https://jhpropertypartners.com/#service-cash-offer"
+      }
+    }
+  ]
+}

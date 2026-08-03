@@ -25,6 +25,18 @@ Live next-session checklist. Checkboxes, not prose. Context lives in
 - [ ] **⛔ BLOCKER: strip `Fast Property Solution` from the site.** See CLAUDE.md.
       The `/testimonials` second `<title>` + `Organization` schema is the urgent
       one. **Needs John's decision on the 4.9/50 review claim.**
+- [x] **Homepage schema rewritten** - `build/homepage_schema.json`. Killed the
+      live `"Business Name"` / `"YOUR COMPANY NAME"` / `"YOUR LOCATION"`
+      placeholders, the foreign-bucket logo, both Anonymous `Review` nodes, and
+      the `RealEstateAgent` type that contradicted ToS section 2.
+- [ ] **⛔ areaServed is UNKNOWN and blocks the schema being complete.** Phone is
+      **(816) = Kansas City**; the entity address is **St. Petersburg, FL**.
+      Which is the market? Do NOT guess - it is the biggest local-SEO field.
+- [ ] **No logo asset exists at usable size.** Owned images are 90x90 / 80x61 /
+      166x31. Need one from John for schema `logo` AND the missing `og:image`.
+- [ ] **Confirm or kill the Service claims** currently live: "No Commissions or
+      Hidden Fees", "Close on Your Timeline". Stripped from the new schema
+      pending John.
 - [ ] **Reword the first consent checkbox** on `/contact` from "By submitting
       your information, you agree..." to "By checking this box, I consent..."
       to match the second one.
